@@ -1,0 +1,13 @@
+/* 1 — анимация по наведению курсора */
+.box:hover .hover {
+  animation: play 2s steps(24) infinite;
+}
+
+/* 2 — бесконечная анимация */
+.infinite {
+  animation: play 2s steps(24) infinite;
+}
+
+@keyframes play {
+  to { background-position: -4320px; }
+}
